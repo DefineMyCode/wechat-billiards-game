@@ -1,0 +1,16 @@
+# 微信小程序项目忽略文件
+node_modules/
+miniprogram_npm/
+.npm/
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# 微信开发者工具配置
+project.private.config.json
+
+# 编译产物
+miniprogram/
+
+tmp
